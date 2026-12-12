@@ -6,6 +6,10 @@ MoveKochi compares door-to-door journeys between locations in the Kochi service 
 
 Balanced results recommend a practical direct walk for very short trips and show nearby ride alternatives alongside it. Short street trips skip transit detours when a direct walk or ride is practical. Longer trips and airport journeys keep direct Uber cars and the available transit alternatives. Airport car estimates include a 10-minute pickup allowance. Airport alternatives include Metro connections by car or the dedicated KMRL feeder between Aluva Metro and Cochin Airport.
 
+## Project origin
+
+MoveKochi is an independently developed journey planner for Kochi, based on a concept by Ankitak973. The project uses third-party libraries, maps, and datasets under their respective terms.
+
 ## Start locally
 
 Use Node.js 22 and Python 3.13. Install once from the project directory.
