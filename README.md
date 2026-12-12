@@ -6,6 +6,14 @@ MoveKochi compares door-to-door journeys between locations in the Kochi service 
 
 Balanced results recommend a practical direct walk for very short trips and show nearby ride alternatives alongside it. Short street trips skip transit detours when a direct walk or ride is practical. Longer trips and airport journeys keep direct Uber cars and the available transit alternatives. Airport car estimates include a 10-minute pickup allowance. Airport alternatives include Metro connections by car or the dedicated KMRL feeder between Aluva Metro and Cochin Airport.
 
+## Screenshots
+
+| Journey planner | Airport to Fort Kochi | Short walk in Edappally |
+| --- | --- | --- |
+| <img src="docs/screenshots/planner-home.png" width="210" alt="MoveKochi mobile journey planner with the Kochi map and trip inputs"> | <img src="docs/screenshots/airport-fort-kochi-feeder.png" width="210" alt="Mobile itinerary from Cochin International Airport to Fort Kochi via feeder, Metro, and Water Metro"> | <img src="docs/screenshots/edappally-short-walk.png" width="210" alt="Mobile route results recommending a short walk in Edappally"> |
+
+[Explore the mobile screenshot walkthrough](docs/screenshots.md) for route comparisons, journey details, and the planner's main features.
+
 ## Project origin
 
 MoveKochi is an independently developed journey planner for Kochi, based on a concept by Ankitak973. The project uses third-party libraries, maps, and datasets under their respective terms.
