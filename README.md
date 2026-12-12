@@ -10,6 +10,10 @@ Balanced results recommend a practical direct walk for very short trips and show
 
 MoveKochi is an independently developed journey planner for Kochi, based on a concept by Ankitak973. The project uses third-party libraries, maps, and datasets under their respective terms.
 
+## Copyright
+
+Copyright © 2026 Ankitak973. All rights reserved for the original MoveKochi code and assets.
+
 ## Start locally
 
 Use Node.js 22 and Python 3.13. Install once from the project directory.
