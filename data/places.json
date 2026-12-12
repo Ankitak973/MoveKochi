@@ -1,0 +1,18 @@
+[
+  {"id":"ernakulam","name":"Ernakulam Junction","area":"Railway station · Ernakulam South","lat":9.96755,"lng":76.29170},
+  {"id":"lulu","name":"LuLu Mall","area":"Shopping centre · Edappally","lat":10.02713,"lng":76.30842},
+  {"id":"fort","name":"Fort Kochi","area":"Heritage district · West Kochi","lat":9.96758,"lng":76.24211},
+  {"id":"marine","name":"Marine Drive","area":"Waterfront · Ernakulam","lat":9.98107,"lng":76.27505},
+  {"id":"infopark","name":"Infopark","area":"IT campus · Kakkanad","lat":10.00697,"lng":76.36299},
+  {"id":"airport","name":"Cochin International Airport","area":"Airport · Nedumbassery","lat":10.15177,"lng":76.39314},
+  {"id":"vyttila","name":"Vyttila Mobility Hub","area":"Transit hub · Vyttila","lat":9.96930,"lng":76.32235},
+  {"id":"highcourt","name":"High Court Junction","area":"Landmark · Ernakulam","lat":9.983745,"lng":76.273928},
+  {"id":"kaloor","name":"Kaloor","area":"Neighbourhood · Ernakulam","lat":9.99422,"lng":76.29186},
+  {"id":"aluva","name":"Aluva Metro Station","area":"Metro station · Aluva","lat":10.10987,"lng":76.34951},
+  {"id":"bolgatty","name":"Bolgatty Palace","area":"Landmark · Mulavukad","lat":9.98960,"lng":76.26700},
+  {"id":"vypin","name":"Vypin","area":"Island · Kochi","lat":9.97936,"lng":76.24087},
+  {"id":"tripunithura","name":"Tripunithura Terminal","area":"Metro station · Tripunithura","lat":9.95066,"lng":76.35292},
+  {"id":"jawaharlal","name":"JLN Stadium","area":"Stadium · Kaloor","lat":9.99781,"lng":76.30152},
+  {"id":"maharajas","name":"Maharaja’s College","area":"Metro station · M.G. Road","lat":9.97349,"lng":76.28506},
+  {"id":"mattancherry","name":"Mattancherry Palace","area":"Museum · Mattancherry","lat":9.95763,"lng":76.25940}
+]
